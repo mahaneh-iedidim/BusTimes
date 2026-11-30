@@ -37,12 +37,3 @@ powershell -File build.ps1 -Ecj lib\ecj.jar -Midp lib\midp.jar
 
 התוצאה: `BusTimes.jar` ו-`BusTimes.jad`. עם `-En` נבנית גם המהדורה באנגלית.
 
-## רישיון ומקורות
-- הקוד: רישיון MIT (ראו `LICENSE`).
-- הנתונים: משרד התחבורה והבטיחות בדרכים, קובצי GTFS פתוחים.
-- הגופנים שבתיקייה `fonts/f` נוצרו מגופני Segoe UI של Microsoft. מי שרוצה גופן אחר משנה את `tools/mkfonts.py`.
-
----
-
-**English:** an offline public-transport timetable MIDlet (J2ME) for Israel. `tools/mkbus.py` builds the data file
-from the Ministry of Transport GTFS feed (it must be rebuilt about once a month). Code: MIT.
